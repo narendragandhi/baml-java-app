@@ -2,10 +2,14 @@
 
 A comprehensive Java demo showcasing BAML (BoundaryML) integration through interactive CLI and REST API.
 
+## 🔗 Related Projects
+
+This demo uses the BAML client from **[baml-java-example](https://github.com/narendragandhi/baml-java-example)** - which contains the BAML source files and generated Java client library.
+
 ## 🚀 Quick Start
 
 ```bash
-# 1. Start BAML Server
+# 1. Start BAML Server (from the baml-java-example repo)
 cd ../baml-java-example
 baml dev
 
